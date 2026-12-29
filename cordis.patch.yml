@@ -1,0 +1,9 @@
+- insert:
+    - id: message-amend-safe
+      name: dsh-message-amend-safe
+      config:
+        preloadDelayMs: 8000
+        preloadIdleMs: 300000
+        preloadMaxSessions: 2
+        preloadChunk: 150
+        backupKeep: 3

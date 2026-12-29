@@ -1,0 +1,58 @@
+{
+  "name": "dsh-message-amend-safe",
+  "version": "0.2.0-safe.2",
+  "description": "安全写入版消息编辑（基于 dsh-message-amend 0.1.7 的界面与编辑逻辑）：写入前先卸载会话、合并最新磁盘事件、用 DSH 校验器严格校验后原子替换，再重新打开会话；原型阶段仅允许白名单测试会话写入。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "session-log",
+    "session-edit",
+    "edit-session",
+    "message-edit",
+    "edit-message",
+    "edit-history",
+    "image-edit",
+    "session-persistence",
+    "compaction",
+    "checkpoint-edit",
+    "format-tracking"
+  ],
+  "license": "MIT",
+  "author": "gosutry",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gosutry/dsh-message-amend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gosutry/dsh-message-amend/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.1"
+  }
+}
